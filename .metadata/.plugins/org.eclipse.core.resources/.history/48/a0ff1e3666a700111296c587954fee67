@@ -1,0 +1,17 @@
+package P1;
+import java.util.Scanner;
+public class Q4{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int[] arr= {2,4,32,8,6,5};
+		int n=sc.nextInt();
+		for(int k : arr) {
+			if(n==k) {
+				System.out.println("Found");
+				return;
+			}
+		}
+		System.out.println("Not Found");
+	}
+
+}
