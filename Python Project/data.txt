@@ -1,3 +1,1 @@
-hello
-I am under the water
-New
+Python file is easy
